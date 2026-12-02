@@ -55,6 +55,19 @@ header .author {
     margin-bottom: 0.2rem;
 }
 
+header .author a {
+    color: inherit;
+    text-decoration: underline;
+    text-decoration-color: rgba(232, 237, 242, 0.45);
+    text-underline-offset: 3px;
+}
+
+header .author a:hover,
+header .author a:focus-visible {
+    color: #ffffff;
+    text-decoration-color: #ffffff;
+}
+
 header .isbn {
     color: #aebccd;
     font-size: 0.85rem;
