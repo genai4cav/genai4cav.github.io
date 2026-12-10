@@ -39,6 +39,7 @@
             <li><a href="#book" class="active">The Book</a></li>
             <li><a href="#labs">Labs</a></li>
             <li><a href="#contents">Contents</a></li>
+            <li><a href="#errata">Errata</a></li>
             <li><a href="#wiley">Wiley Resources</a></li>
         </ul>
     </nav>
@@ -86,7 +87,12 @@
                 <li><span class="tag">Ch 22</span> Add a runtime safety guardrail in a driving simulator</li>
             </ul>
 
-            <p class="note">Hands-on labs coming soon.</p>
+            <p class="cta-row">
+                <a class="btn btn-primary" href="https://github.com/genai4cav/labs"
+                   target="_blank" rel="noopener noreferrer">Labs on GitHub &rarr;</a>
+                <a class="btn btn-outline" href="https://github.com/genai4cav/labs/archive/refs/tags/v1.0.1.zip"
+                   rel="noopener noreferrer">Download v1.0.1 (ZIP)</a>
+            </p>
         </section>
 
         <section id="contents">
@@ -95,8 +101,8 @@
             whether it fits their needs. It is organized into seven parts spanning 22
             chapters, grouped into four conceptual layers that progress from generative
             and multimodal models, through the model interface and agentic systems, to
-            adaptation and validation. Each chapter pairs concepts with a CAV-grounded
-            application and a runnable lab. Chapters are largely self-contained, so the
+            adaptation and validation. Chapters pair concepts with CAV-grounded
+            applications, and 21 of the 22 have runnable labs. Chapters are largely self-contained, so the
             structure below also maps the reading and teaching paths that follow.</p>
 
             <h3 class="sub">Parts &amp; Chapters</h3>
@@ -111,34 +117,34 @@
                     <tr class="layer-gen">
                         <td rowspan="2" class="layer-cell">Generative &amp; Multimodal Models</td>
                         <td class="part-cell"><strong>Part 1</strong><span>Foundations</span></td>
-                        <td>1. Introduction to Generative AI for CAV Systems<br>2. Large Language Models</td>
+                        <td>1. Introduction to Generative AI for CAV Systems<br>2. Large Language Models: Architecture and Operation</td>
                     </tr>
                     <tr class="layer-gen">
                         <td class="part-cell"><strong>Part 2</strong><span>Multimodal Representation</span></td>
-                        <td>3. Diffusion and Flow Matching<br>4. GANs, VAEs, and Autoregressive Models<br>5. Vision-Language Models<br>6. Video Large Language Models</td>
+                        <td>3. Diffusion and Flow Matching<br>4. GANs, VAEs, and Autoregressive Models<br>5. Vision-language Models for Scene Understanding<br>6. Video Large Language Models for Temporal Reasoning in Driving Environments</td>
                     </tr>
                     <tr class="layer-interface">
                         <td class="layer-cell">Model Interface</td>
                         <td class="part-cell"><strong>Part 3</strong><span>Language-Based Interaction</span></td>
-                        <td>7. Prompt Engineering<br>8. Retrieval-Augmented Generation<br>9. Function Calling and Tool Use</td>
+                        <td>7. Prompt Engineering<br>8. Retrieval-augmented Generation for Context Grounding<br>9. Function Calling and Tool Use</td>
                     </tr>
                     <tr class="layer-agentic">
                         <td rowspan="2" class="layer-cell">Agentic Systems &amp; Protocols</td>
                         <td class="part-cell"><strong>Part 4</strong><span>Agentic Intelligence</span></td>
-                        <td>10. GenAI Agent Architectures<br>11. Multi-Agent Systems<br>12. Orchestration Frameworks</td>
+                        <td>10. GenAI Agent Architectures<br>11. GenAI Multi-agent Systems<br>12. Orchestration Frameworks for Agentic AI</td>
                     </tr>
                     <tr class="layer-agentic">
                         <td class="part-cell"><strong>Part 5</strong><span>Communication Protocols</span></td>
-                        <td>13. Communication Protocols<br>14. Model Context Protocol (MCP)<br>15. Agent-to-Agent (A2A) Protocols<br>16. Capability Composition with MCP and A2A</td>
+                        <td>13. Communication Protocols for Agentic AI<br>14. Model Context Protocol for Agentic Systems<br>15. Agent-to-agent Protocols for Collaborative Intelligence<br>16. Integrated CAV Agent Architectures with MCP and A2A</td>
                     </tr>
                     <tr class="layer-validation">
                         <td rowspan="2" class="layer-cell">Adaptation &amp; Validation</td>
                         <td class="part-cell"><strong>Part 6</strong><span>Adaptation and Deployment</span></td>
-                        <td>17. Supervised Fine-Tuning<br>18. Reinforcement Learning Fine-Tuning<br>19. Knowledge Distillation</td>
+                        <td>17. Supervised Fine-tuning<br>18. Reinforcement Learning Fine-tuning<br>19. Knowledge Distillation for Edge Deployment</td>
                     </tr>
                     <tr class="layer-validation">
                         <td class="part-cell"><strong>Part 7</strong><span>Validation and Safety</span></td>
-                        <td>20. Simulation Platforms<br>21. Evaluation of Generative AI Systems<br>22. Ethical and Safety Considerations</td>
+                        <td>20. Simulation Platforms for GenAI-driven CAVs<br>21. Evaluation of Generative AI Systems in CAVs<br>22. Ethical and Safety Considerations</td>
                     </tr>
                 </tbody>
             </table>
@@ -226,15 +232,27 @@
             </div>
         </section>
 
+        <section id="errata">
+            <h2>Errata and Updates</h2>
+            <p>Corrections to the book will be listed here. None have been posted yet.</p>
+            <p>Labs v1.0.1 is the first public release of the companion labs. Lab changes
+            are recorded in the
+            <a href="https://github.com/genai4cav/labs/blob/main/CHANGELOG.md"
+               target="_blank" rel="noopener noreferrer">changelog</a>.
+            To report an error in the book or the labs, open an issue in the
+            <a href="https://github.com/genai4cav/labs/issues"
+               target="_blank" rel="noopener noreferrer">labs repository</a>.</p>
+        </section>
+
         <section id="wiley" class="resources">
             <h2>Wiley Resources</h2>
-            <p>Instructor and supplementary materials are provided through Wiley. The book's
-            Wiley page is the home for ordering information, supplementary resources, and the
-            instructor materials for adopters.</p>
+            <p>The Wiley Companion Website, managed by the publisher, is the home of the
+            instructor materials, available to verified instructors. This site is maintained
+            by the author.</p>
             <p class="cta-row">
                 <a class="btn btn-outline"
-                   href="https://www.wiley.com/en-us/shop/general-introductory-computer-science/generative-ai-for-connected-and-autonomous-vehicles-p-9781394426683"
-                   target="_blank" rel="noopener noreferrer">Visit the Wiley book page &rarr;</a>
+                   href="https://www.wiley.com/go/han/generativeai1"
+                   target="_blank" rel="noopener noreferrer">Visit the Wiley Companion Website &rarr;</a>
             </p>
         </section>
     </div>
